@@ -18,12 +18,12 @@
     section {
       padding: 80px 0;
     }
-    #home {
-  background: linear-gradient(rgba(185, 7, 7, 0.6), rgba(0, 0, 0, 0.6)),
-              url('./web.jpg') center/cover no-repeat;
-  height: 10vh;
-}
 
+    #home {
+      background: linear-gradient(rgba(185, 7, 7, 0.6), rgba(0, 0, 0, 0.6)),
+        url('./web.jpg') center/cover no-repeat;
+      height: 10vh;
+    }
   </style>
 </head>
 
@@ -61,24 +61,25 @@
 
     </div>
   </nav>
-  <section id="home" class=" d-flex align-items-center text-white text-center" style="background: url('./web.jpg') center/cover; height:35vh;" >
+  <section id="home" class=" d-flex align-items-center text-white text-center"
+    style="background: url('./web.jpg') center/cover; height:35vh;">
     <div class="container">
 
       <div class="row">
         <div class="col-12 col-md-6 bg-ligh text-dark p-4 rounded">
           <div class="text-center">
             <img src="./ASKlogo.jpeg" class="img-fluid rounded-circle shadow" style="width:100px;">
-          
-          </div>
-          </div>
-          <div class="col-12 col-md-6 bg-success text-dark p-4 rounded">
-            <h4>I'am :</h4>
-            <p> <i>Web Developer <br> Mobile app Developer <br> Freelancer..</i> </p>
 
-            <button class="btn btn-info mt-3">Show more</button>
           </div>
         </div>
+        <div class="col-12 col-md-6 bg-success text-dark p-4 rounded">
+          <h4>I'am :</h4>
+          <p> <i>Web Developer <br> Mobile app Developer <br> Freelancer..</i> </p>
+
+          <button class="btn btn-info mt-3">Show more</button>
+        </div>
       </div>
+    </div>
   </section>
   <section id="skills">
     <div class="container text-center">
@@ -160,24 +161,34 @@
     <div class="container">
 
       <h2 class="text-center mb-4">Contact Me</h2>
-      <div>
+      <div class="row">
+        <div></div>
         <p class="text-center">for more information, you can reach me at:</p>
-      <p class="text-center"><strong>LinkedIn: <a href="https://et.linkedin.com/in/awel-surur-81577b351"> Awel Surur</a></strong></p> 
-       <p class="text-center"><strong>Telegram: <a href="https://t.me/ASK9669"> ASK</a></strong></p> 
-      <p class="text-center"><strong>Twiter: <a href="https://x.com/AwelSuur69"> Awel Surur</a></strong></p>
-     <p class="text-center"><strong>facebook: <a href="https://www.facebook.com/p/Awel-Surur-page-100064131548105/"> Awel Surur</a></strong></p>
-    </div>
+        <div class="col-12 col-md-6 col-xl-3 ">
+          <p class="text-center"><strong>LinkedIn: <a href="https://et.linkedin.com/in/awel-surur-81577b351"> Awel
+                Surur</a></strong></p>
+        </div>
+        <div class="col-12 col-md-6 col-xl-3 ">
+          <p class="text-center"><strong>Telegram: <a href="https://t.me/ASK9669"> ASK</a></strong></p>
+        </div>
+        <div class="col-12 col-md-6 col-xl-3 ">
+          <p class="text-center"><strong>Twiter: <a href="https://x.com/AwelSuur69"> Awel Surur</a></strong></p>
+        </div>
+        <div class="col-12 col-md-6 col-xl-3 ">
+          <p class="text-center"><strong>facebook: <a
+                href="https://www.facebook.com/p/Awel-Surur-page-100064131548105/">~Awel Surur</a></strong></p>
+        </div>
       </div>
+    </div>
+    <form class="shadow p-4">
 
-      <form class="shadow p-4">
+      <input type="text" class="form-control mb-3" placeholder="Your Name">
+      <input type="email" class="form-control mb-3" placeholder="Your Email">
+      <textarea class="form-control mb-3" placeholder="Message"></textarea>
 
-        <input type="text" class="form-control mb-3" placeholder="Your Name">
-        <input type="email" class="form-control mb-3" placeholder="Your Email">
-        <textarea class="form-control mb-3" placeholder="Message"></textarea>
+      <button class="btn btn-primary w-100">Send Message</button>
 
-        <button class="btn btn-primary w-100">Send Message</button>
-
-      </form>
+    </form>
 
     </div>
   </section>
